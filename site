@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Vistorias | WhatsApp</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #000;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 360px;
+      padding: 20px;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #0f3d4c; /* azul petróleo provisório */
+    }
+
+    .subtitle {
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: block;
+      background-color: #0f3d4c; /* azul petróleo */
+      color: #fff;
+      text-decoration: none;
+      padding: 15px;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    .footer {
+      margin-top: 25px;
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="logo">Prime Vistorias</div>
+    <div class="subtitle">
+      Atendimento rápido e profissional.<br>
+      Clique abaixo para falar conosco no WhatsApp.
+    </div>
+
+    <a class="btn" href="https://wa.me/55SEUNUMEROAQUI?text=Olá!%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20informações%20sobre%20vistorias." target="_blank">
+      📲 Falar no WhatsApp
+    </a>
+
+    <div class="footer">
+      © Prime Vistorias
+    </div>
+  </div>
+
+</body>
+</html>
